@@ -1,0 +1,5 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="#253DC1" /> <!-- Transparent background -->
+    <corners android:radius="8dp" />   <!-- Increased from 16dp to 28dp -->
+    <stroke android:width="2dp" android:color="#FFD700" /> <!-- Gold border -->
+</shape>
